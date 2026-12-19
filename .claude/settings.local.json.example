@@ -20,7 +20,7 @@
             "Edit(examples/*/README*.md)",
             "Edit(examples/*/TICKET*.md)",
             "Edit(./CLAUDE.md)",
-            "Edit(lesson_smith_upskill_template/**/*.py)",
+            "Edit(learn_build_personal_knowledge_base/**/*.py)",
             "Edit(tests/**/*.py)",
             "Edit(scripts/**/*.py)",
             "Read(========== Bash Section ==========)",
