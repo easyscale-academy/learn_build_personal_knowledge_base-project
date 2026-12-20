@@ -1,6 +1,7 @@
 [project]
 name = "learn_build_personal_knowledge_base"
 version = "0.1.1"
+description = "Teaches students to build a public, AI-readable personal knowledge base that doubles as proof of skill in a job search."
 requires-python = ">=3.12,<4.0"
 dependencies = [
 ]

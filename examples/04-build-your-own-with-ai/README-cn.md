@@ -35,7 +35,7 @@ description: "讲清楚示例知识库的九条要求各是靠什么设计实现
 ## 3. 前置知识
 
 - 读完第 02, 03 篇, 手边有第 03 篇填好的九条对照表. (九条要求就是第 02 篇列的那九条: 从 "AI native" 一直到 "可移植, 内容永远是你的".)
-- 一台电脑. Mac, Windows, Linux 都可以, AI 会按你的系统调整步骤.
+- 一台电脑. Mac 和 Linux 直接在本机做就行. 用 Windows 的话, 建议别在 Windows 上直接搭, 改用 GitHub Codespaces: 它是 GitHub 在浏览器里借给你的一台 Linux 电脑. 这时你还没有自己的知识库 repo, 所以在 github.com/codespaces 上开一个空白的 Codespace. 在它的终端里装好 AI agent, 告诉 AI "我在 GitHub Codespaces 里", 它就会按 Linux 给你步骤, 省掉一大堆只有 Windows 才会碰到的坑.
 - 一个能读写文件, 能在你电脑上跑命令的 AI agent, 比如 Claude Code, Codex 或 Antigravity. 只能聊天的网页版 chatbot 可以陪你走模式一 (只搞懂原理那个), 但没法替你在电脑上动手.
 - 没用过终端和 git 也没关系. 提示词会让 AI 先摸清你的底, 再决定讲多细.
 
